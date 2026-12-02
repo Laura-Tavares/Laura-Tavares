@@ -1,11 +1,11 @@
-<h1 align="center"><b>Hi, I'm Laura Tavares!</b></h1>
+<h1 align="center"><b>Laura Tavares</b></h1>
 
 <p align="center">
-Master’s student in Morphological Sciences at UFRJ, with experience in RNA-seq, small RNA-seq and bioinformatics applied to genetics and genomics.
+MSc researcher in Morphological Sciences at the Federal University of Rio de Janeiro (UFRJ), working at the intersection of molecular biology and computational biology.
 </p>
 
 <p align="center">
-Interested in non-coding RNAs, transcriptomics, computational biology and their applications in biomedical sciences.
+My research interests include transcriptomics, non-coding RNAs, gene regulation and the analysis of high-throughput sequencing data. 
 </p>
 
 <p align="center">
@@ -14,15 +14,16 @@ Interested in non-coding RNAs, transcriptomics, computational biology and their 
 
 ---
 
-### 🧬 Research & Technical Skills
+### 🧬 Research & Computational Biology
 
 - RNA-seq and small RNA-seq analysis
 - Transcriptomics and gene expression profiling
 - Differential expression analysis
 - Functional enrichment and pathway analysis
 - Non-coding RNA and transposable element analysis
+- Reproducible analysis of high-throughput sequencing data
 
-### 💻 Programming & Data Analysis
+### 💻 Computational analysis
 
 <span> 
   <img align="center" alt="bash" height="40" width="50" src="https://github.com/devicons/devicon/blob/master/icons/bash/bash-original.svg">
